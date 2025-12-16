@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #f4f6fa;
+    color: #333;
+}
+
+/* TOP BAR */
+.topbar {
+    background: linear-gradient(90deg, #2b6cb0, #3182ce);
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.topbar nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: 500;
+}
+
+.topbar nav .active {
+    text-decoration: underline;
+}
+
+.user {
+    font-weight: bold;
+}
+
+/* WELCOME */
+.welcome {
+    background: white;
+    margin: 30px auto;
+    max-width: 1100px;
+    padding: 30px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.welcome h1 {
+    font-size: 32px;
+    color: #2b6cb0;
+}
+
+.welcome p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.welcome img {
+    width: 260px;
+}
+
+/* DASHBOARD */
+.dashboard {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #2b6cb0;
+}
+
+.card ul {
+    list-style: none;
+}
+
+.card ul li {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.card ul li span {
+    float: right;
+    color: #888;
+    font-size: 13px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #3182ce;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2b6cb0;
+}
+
+/* PROGRESS */
+.progress {
+    text-align: center;
+}
+
+.circle {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto;
+    border-radius: 50%;
+    background: conic-gradient(
+        #38a169 0% 65%,
+        #ecc94b 65% 80%,
+        #e53e3e 80% 100%
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.circle span {
+    background: white;
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.legend {
+    margin-top: 15px;
+    text-align: left;
+}
+
+.legend span {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+.green { background: #38a169; }
+.yellow { background: #ecc94b; }
+.red { background: #e53e3e; }
+
+/* BOTTOM */
+.bottom {
+    max-width: 1100px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
